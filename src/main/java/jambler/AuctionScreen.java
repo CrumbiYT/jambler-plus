@@ -100,8 +100,9 @@ class AuctionScreen extends BaseScreen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
-		super.extractRenderState(g, mouseX, mouseY, delta);
+	public void extractRenderState(GuiGraphicsExtractor g) {
+		super.extractRenderState(g);
+		int mouseX = g.mouseX(), mouseY = g.mouseY();
 		int x = width / 2 - 195, r = width / 2 + 5;
 		var list = items();
 		for (int i = 0; i < 40 && page * 40 + i < list.size(); i++) {

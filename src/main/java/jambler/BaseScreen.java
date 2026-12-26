@@ -36,9 +36,9 @@ abstract class BaseScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
+	public void extractRenderState(GuiGraphicsExtractor g) {
 		g.fill(width / 2 - 205, 4, width / 2 + 205, height - 4, Hud.PANEL);
 		g.centeredText(font, "J+  " + title.getString(), width / 2, 10, State.accent());
-		super.extractRenderState(g, mouseX, mouseY, delta);
+		super.extractRenderState(g);
 	}
 }

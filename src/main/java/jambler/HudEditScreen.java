@@ -22,7 +22,7 @@ class HudEditScreen extends BaseScreen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
+	public void extractRenderState(GuiGraphicsExtractor g) {
 		g.centeredText(font, "Left click: move stats. Right click: move auction. Esc: save.", width / 2, height / 2, State.accent());
 		Hud.draw(g, font);
 		g.fill(width / 2 - 105, State.config.auctionY, width / 2 + 105, State.config.auctionY + 2, State.accent());

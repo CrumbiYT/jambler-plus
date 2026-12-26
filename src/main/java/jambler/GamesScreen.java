@@ -72,8 +72,8 @@ class GamesScreen extends BaseScreen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
-		super.extractRenderState(g, mouseX, mouseY, delta);
+	public void extractRenderState(GuiGraphicsExtractor g) {
+		super.extractRenderState(g);
 		int x = width / 2 - 195;
 		g.text(font, Games.RULES[Games.game], x, 48, Hud.GREY, true);
 		g.text(font, Games.busy() ? Games.player + " bet " + State.money(Games.bet) + " - " + Games.status : Games.status, x, 59, Hud.WHITE, true);
